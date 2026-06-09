@@ -495,6 +495,42 @@
       line-height: 1.7;
     }
     footer strong { color: var(--text); }
+    .footer-credit {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 1rem;
+      padding: 0.45rem 1rem;
+      background: var(--bg-3);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .footer-credit:hover {
+      border-color: var(--saffron);
+      color: var(--saffron);
+      background: var(--saffron-light);
+    }
+    .footer-credit strong { color: var(--text); font-weight: 600; transition: color 0.2s; }
+    .footer-credit:hover strong { color: var(--saffron); }
+    .header-built-by {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      text-decoration: none;
+      padding: 0.3rem 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .header-built-by:hover { border-color: var(--saffron); color: var(--saffron); background: var(--saffron-light); }
+    @media (max-width: 640px) { .header-built-by { display: none; } }
     .flag-colors {
       display: flex;
       justify-content: center;
@@ -578,6 +614,9 @@
       </div>
     </a>
     <div class="header-right">
+      <a href="https://pawankumarranjan.vercel.app/" target="_blank" rel="noopener" class="header-built-by">
+        ⚡ by <strong>Pawan Kumar Ranjan</strong>
+      </a>
       <div class="search-wrapper">
         <span class="search-icon">🔍</span>
         <input type="text" id="searchInput" placeholder="Search topics, events…" autocomplete="off" />
@@ -714,6 +753,9 @@
     <div class="fc-w"></div>
     <div class="fc-g"></div>
   </div>
+  <a href="https://pawankumarranjan.vercel.app/" target="_blank" rel="noopener" class="footer-credit">
+    <span>👨‍💻</span> Designed &amp; Built by <strong>Pawan Kumar Ranjan</strong> · Full Stack Developer
+  </a>
 </footer>
 
 <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
